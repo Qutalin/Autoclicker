@@ -28,6 +28,7 @@ ITMO эмулирует ввод на уровне системы, круто н
 
 MIT. Делай что хочешь, только не жалуйся, если забанят.
 
+Важно: Windows SmartScreen может показать предупреждение про "неизвестное приложение", потому что файл не подписан цифровой подписью. Это нормально для новых проектов. Нажмите "Подробнее" → "Выполнить в любом случае".
 
 
 # ITMO
@@ -59,3 +60,5 @@ If you launched the application as administrator, ITMO also needs to be launched
 ## License
 
 MIT. Do whatever you want, just don't complain if you get banned.
+
+Important: Windows SmartScreen may show a warning about an "unknown application" because the file is not digitally signed. This is normal for new projects. Click on "More Details" → "Execute anyway."
